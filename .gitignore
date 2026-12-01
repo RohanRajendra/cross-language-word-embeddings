@@ -225,7 +225,7 @@ __marimo__/
 # agents 
 .agents/
 
-# repo specific
+# repo specific data ignored
 notes/
 shakespeare_plays.txt
-
+*.vec 
