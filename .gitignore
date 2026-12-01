@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# agents 
+.agents/
+
+# repo specific data ignored
+notes/
+shakespeare_plays.txt
+*.vec 
+links.tab
+
